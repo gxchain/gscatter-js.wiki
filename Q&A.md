@@ -47,3 +47,5 @@ vote.onclick = function () {
     proxyYourMethods.vote(['xxx'])
 }
 ```
+### Q:有demo吗？
+A:[看这里](https://github.com/gxchain/gscatter-js/blob/master/mock-sites/%20core/index.html)，可以通过[puer](https://github.com/leeluolee/puer)等工具serve，不要用file://协议打开。
